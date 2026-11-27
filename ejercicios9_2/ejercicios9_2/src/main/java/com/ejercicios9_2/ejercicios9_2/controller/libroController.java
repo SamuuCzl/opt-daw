@@ -22,7 +22,6 @@ public class libroController {
         this.servicio = servicio;
     }
 
-    // Crear un libro
     @PostMapping
     public ResponseEntity<libroDto> crear(@RequestBody libroCrearDto datos) {
 
@@ -31,14 +30,13 @@ public class libroController {
         return ResponseEntity.status(HttpStatus.CREATED).body(libro);
     }
 
-    // Mostrar todos los libros
     @GetMapping
     public ResponseEntity<List<libroResumenDto>> listar() {
 
         return ResponseEntity.ok(servicio.listarLibros());
     }
 
-    // Buscar un libro por su ID
+    // Buscar un libro
     @GetMapping("/{id}")
     public ResponseEntity<libroDto> buscar(@PathVariable int id) {
 
@@ -97,7 +95,7 @@ public class libroController {
     public ResponseEntity<errorDto> errorJson() {
 
         return ResponseEntity.badRequest()
-                .body(new errorDto("Los datos enviados no son válidos"));
+                .body(new errorDto("Los datos enviados no son validos"));
     }
 }
 

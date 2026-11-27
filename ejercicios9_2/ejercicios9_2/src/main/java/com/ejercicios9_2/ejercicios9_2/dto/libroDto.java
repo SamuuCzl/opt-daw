@@ -2,15 +2,15 @@ package com.ejercicios9_2.ejercicios9_2.dto;
 
 public class libroDto {
 
-        private int id;
+        private Integer id;
         private String titulo;
         private String autor;
         private String isbn;
-        private int anioPublicacion;
-        private boolean prestado;
+        private Integer anioPublicacion;
+        private Boolean prestado;
 
-        public libroDto(int id, String titulo, String autor,
-                        String isbn, int anioPublicacion, boolean prestado) {
+        public libroDto(Integer id, String titulo, String autor,
+                        String isbn, Integer anioPublicacion, Boolean prestado) {
             this.id = id;
             this.titulo = titulo;
             this.autor = autor;
@@ -19,7 +19,7 @@ public class libroDto {
             this.prestado = prestado;
         }
 
-        public int getId() {
+        public Integer getId() {
             return id;
         }
 
@@ -35,11 +35,11 @@ public class libroDto {
             return isbn;
         }
 
-        public int getAnioPublicacion() {
+        public Integer getAnioPublicacion() {
             return anioPublicacion;
         }
 
-        public boolean isPrestado() {
+        public Boolean isPrestado() {
             return prestado;
         }
 }

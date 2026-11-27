@@ -1,15 +1,15 @@
 package com.ejercicios9_2.ejercicios9_2.dto;
 
 public class libroResumenDto {
-    private int id;
+    private Integer id;
     private String titulo;
 
-    public libroResumenDto(int id, String titulo) {
+    public libroResumenDto(Integer id, String titulo) {
         this.id = id;
         this.titulo = titulo;
     }
 
-    public int getId() {
+    public Integer getId() {
         return id;
     }
 

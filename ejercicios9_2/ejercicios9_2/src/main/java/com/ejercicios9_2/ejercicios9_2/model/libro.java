@@ -2,16 +2,16 @@ package com.ejercicios9_2.ejercicios9_2.model;
 
 public class libro {
 
-    private int id;
+    private Integer id;
     private String titulo;
     private String autor;
     private String isbn;
-    private int anioPublicacion;
-    private boolean prestado;
+    private Integer anioPublicacion;
+    private Boolean prestado;
     private String notasInternas;
 
-    public libro(int id, String titulo, String autor, String isbn,
-                 int anioPublicacion, String notasInternas) {
+    public libro(Integer id, String titulo, String autor, String isbn,
+                 Integer anioPublicacion, String notasInternas) {
 
         if (titulo == null || titulo.isBlank()) {
             throw new IllegalArgumentException("El título no puede estar vacío");
@@ -52,7 +52,7 @@ public class libro {
         prestado = false;
     }
 
-    public int getId() {
+    public Integer getId() {
         return id;
     }
 
@@ -68,11 +68,11 @@ public class libro {
         return isbn;
     }
 
-    public int getAnioPublicacion() {
+    public Integer getAnioPublicacion() {
         return anioPublicacion;
     }
 
-    public boolean isPrestado() {
+    public Boolean isPrestado() {
         return prestado;
     }
 

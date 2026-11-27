@@ -6,15 +6,26 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="ejercicios9_2" />
-        <module name="actividad3" />
-        <module name="ejerepaso3" />
-        <module name="ejerepaso1" />
         <module name="ejercicio4" />
+        <module name="ejercicios9_2" />
         <module name="actividad9_1" />
+        <module name="actividad3" />
         <module name="ejercicio5" />
         <module name="ejercicio6" />
         <module name="ejerRepaso2" />
+        <module name="ejerepaso3" />
+        <module name="calculadora" />
+        <module name="ejerepaso1" />
+      </profile>
+      <profile name="Annotation profile for ejer1JPA" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="ejer1JPA" />
+        <module name="jpa" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
@@ -29,6 +40,8 @@
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="actividad3" options="-parameters" />
       <module name="actividad9_1" options="-parameters" />
+      <module name="calculadora" options="-parameters" />
+      <module name="ejer1JPA" options="-parameters" />
       <module name="ejerRepaso2" options="-parameters" />
       <module name="ejercicio4" options="-parameters" />
       <module name="ejercicio5" options="-parameters" />
@@ -36,6 +49,7 @@
       <module name="ejercicios9_2" options="-parameters" />
       <module name="ejerepaso1" options="-parameters" />
       <module name="ejerepaso3" options="-parameters" />
+      <module name="jpa" options="-parameters" />
       <module name="repaso1" options="-parameters" />
       <module name="repaso2" options="-parameters" />
       <module name="repaso3" options="-parameters" />

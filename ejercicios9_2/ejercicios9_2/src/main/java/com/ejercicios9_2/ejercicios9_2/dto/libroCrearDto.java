@@ -5,7 +5,7 @@ public class libroCrearDto {
     private String titulo;
     private String autor;
     private String isbn;
-    private int anioPublicacion;
+    private Integer anioPublicacion;
 
     public libroCrearDto() {
     }
@@ -38,7 +38,7 @@ public class libroCrearDto {
         return anioPublicacion;
     }
 
-    public void setAnioPublicacion(int anioPublicacion) {
+    public void setAnioPublicacion(Integer anioPublicacion) {
         this.anioPublicacion = anioPublicacion;
     }
 }
